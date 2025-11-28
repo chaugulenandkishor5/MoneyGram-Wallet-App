@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>MoneyGram wallet app</title>
+	<link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+	<link rel="stylesheet" type="text/css" href="css/all.css" />
+	<link rel="stylesheet" type="text/css" href="css/slick.css " />
+	<link rel="stylesheet" type="text/css" href="css/slick-theme.css " />
+	<link rel="stylesheet" type="text/css" href="css/custom.css" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<section class="container-fluid header">
+		<div class="container">
+			<nav class="navbar navbar-expand-lg navbar-dark">
+				<div class="container-fluid">
+					<a class="navbar-brand" href="index.html"><img src="images/MoneyGram-Wallet_Logo_white.png" class="logo" /><img src="images/mg-logo-xs.png" class="logo-xs" /></a>
+					<div class="collapse navbar-collapse" id="collapsibleNavbar">
+						<ul class="navbar-nav me-auto">
+							<li class="nav-item">
+								<a class="nav-link" href="how-to-use.html">How to use MoneyGram Wallet</a>
+							</li>
+						</ul>
+					</div>
+					<div class="login-col">
+						<a class="help-link" href="help-faq-starting-point.html">Help</a>
+						<div class="lang_selector">
+							<div class="lang_selector__value desktop_language_display">
+								<img src="images/flags/us.svg">
+							</div>
+							<div class="lang_selector__value mobile_language_display xs-globe">
+								<img src="images/flags/us.svg">
+							</div>
+							<div class="country-dropdown-menu">
+								<div class="title-bar">
+									<h6>Change location and language</h6>
+									<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+								</div>
+								<div class="dropdown">
+									<div class="select-country-cont">
+										<p>Your Location</p>
+										<div class="dropdown-toggle selected-location">
+											<img src="images/flags/us.svg">
+											<span>United States</span>
+										</div>
+										<ul class="value-list">
+											<li><img src="images/flags/us.svg">United States</li>
+											<li><img src="images/flags/portugal.svg">Portugal</li>
+											<li><img src="images/flags/spain.svg">Spain</li>
+											<li><img src="images/flags/uk.svg">United Kingdom</li>
+										</ul>
+									</div>
+									<div class="select-country-cont">
+										<p>Your Language</p>
+										<div class="dropdown-toggle selected-language">
+											<span>English</span>
+										</div>
+										<ul class="value-list2">
+											<li>English</li>
+											<li>Spanish</li>
+										</ul>
+									</div>
+									<a class="btn primary-btn">Save</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</nav>
+		</div>
+	</section>
+	<section class="container-fluid hero-sec" style="background-image: url('images/hex-bg.jpg');">
+		<div class="container opportunities">
+			<div class="row">
+				<div class="col-lg-12 appo-sec">
+					<p class="small">opportunities abound</p>
+					<img src="images/MoneyGram-Wallet_AppICON.svg" class="app-icon img-fluid">
+					<h1>Where digital funds meet <br>MoneyGram's powerful <br>global network</h1>
+					<p>With MoneyGram Wallet, you can send, receive, hold, add, withdraw <br>and request USDC digital dollars with a few taps worldwide.</p>
+				</div>
+			</div>
+		</div>
+		<div class="container marketplace">
+			<div class="row">
+				<div class="col-lg-6 image">
+					<img src="images/mobile-mockup.png">
+				</div>
+				<div class="col-lg-6 content">
+					<h2>Add & Withdraw USDC at 1K+ Participating MoneyGram locations</h2>
+					<p>Activate your non-custodial wallet today from within MGO to automatically link your MoneyGram profile.</p>
+					<div class="mkt-download">
+						<a class="btn"><img src="images/Apple Marketplace.png"></a>
+						<a class="btn"><img src="images/Google Marketplace.png"></a>
+					</div>
+					<div class="qr-code">
+						<img src="images/MoneyGram_QR.svg">
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="container-fluid global-app-location" style="background-image: url('images/globe-widget.jpg');">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-6 content">
+					<h3>App download available in the <br>United States and Brazil with <br>more countries coming soon</h3>
+					<p>Add and withdraw available in 200+ countries <br>and territories.</p>
+					<a href="#" class="btn-secondary" data-bs-toggle="modal" data-bs-target="#country-list-Modal">View all countries & territories</a>
+				</div>
+				<div class="col-lg-6 country-list">
+					<ul>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="modal fade countryListModal" id="country-list-Modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-lg">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h5 class="modal-title" id="exampleModalLabel">Available countries and territories:</h5>
+					<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<div class="modal-body">
+					<ul class="nav nav-pills mb-4" id="pills-tab" role="tablist">
+						<li class="nav-item" role="presentation">
+							<button class="nav-link " id="pills-available-tab" data-bs-toggle="pill" data-bs-target="#pills-available" type="button" role="tab" aria-controls="pills-available" aria-selected="true">Available now</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link active" id="pills-add-tab" data-bs-toggle="pill" data-bs-target="#pills-add" type="button" role="tab" aria-controls="pills-add" aria-selected="false">Add</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="pills-withdraw-tab" data-bs-toggle="pill" data-bs-target="#pills-withdraw" type="button" role="tab" aria-controls="pills-withdraw" aria-selected="false">Withdraw</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="pills-coming-tab" data-bs-toggle="pill" data-bs-target="#pills-coming" type="button" role="tab" aria-controls="pills-coming" aria-selected="false">Coming soon</button>
+						</li>
+					</ul>
+					<div class="tab-content" id="pills-tabContent">
+						<div class="tab-pane fade" id="pills-available" role="tabpanel" aria-labelledby="pills-available-tab" tabindex="0">
+							A
+						</div>
+						<div class="tab-pane fade show active" id="pills-add" role="tabpanel" aria-labelledby="pills-add-tab" tabindex="0">
+							<ul>
+								<li><span><img src="images/flags/us.svg"> UNITED STATES</span></li>
+								<li><span><img src="images/flags/brazil.svg"> BRAZIL</span></li>
+								<li><span><img src="images/flags/mexico.svg"> MEXICO</span></li>
+								<li><span><img src="images/flags/turks.svg"> TURKS AND CAICOS ISLANDS</span></li>
+								<li><span><img src="images/flags/bolivia.svg"> BOLIVIA</span></li>
+								<li><span><img src="images/flags/malaysia.svg"> MALAYSIA</span></li>
+								<li><span><img src="images/flags/turks.svg"> TURKS AND CAICOS ISLANDS</span></li>
+								<li><span><img src="images/flags/bolivia.svg"> BOLIVIA</span></li>
+								<li><span><img src="images/flags/malaysia.svg"> MALAYSIA</span></li>
+								<li><span><img src="images/flags/turks.svg"> TURKS AND CAICOS ISLANDS</span></li>
+								<li><span><img src="images/flags/bolivia.svg"> BOLIVIA</span></li>
+								<li><span><img src="images/flags/malaysia.svg"> MALAYSIA</span></li>
+								<li><span><img src="images/flags/uk.svg"> UNITED KINGDOM</span></li>
+								<li><span><img src="images/flags/portugal.svg"> PORTUGAL</span></li>
+								<li><span><img src="images/flags/uganda.svg"> UGANDA</span></li>
+								<li><span><img src="images/flags/thailand.svg"> THAILAND</span></li>
+								<li><span><img src="images/flags/norway.svg"> NORWAY</span></li>
+								<li><span><img src="images/flags/sweden.svg"> SWEDEN</span></li>
+								<li><span><img src="images/flags/thailand.svg"> THAILAND</span></li>
+								<li><span><img src="images/flags/norway.svg"> NORWAY</span></li>
+								<li><span><img src="images/flags/sweden.svg"> SWEDEN</span></li>
+								<li><span><img src="images/flags/thailand.svg"> THAILAND</span></li>
+								<li><span><img src="images/flags/norway.svg"> NORWAY</span></li>
+								<li><span><img src="images/flags/sweden.svg"> SWEDEN</span></li>
+								<li><span><img src="images/flags/salvador.svg"> EL SALVADOR</span></li>
+								<li><span><img src="images/flags/nigeria.svg"> NIGERIA</span></li>
+								<li><span><img src="images/flags/spain.svg"> SPAIN</span></li>
+								<li><span><img src="images/flags/equador.svg"> ECUADOR</span></li>
+								<li><span><img src="images/flags/morocco.svg"> MOROCCO</span></li>
+								<li><span><img src="images/flags/sierra-leon.svg"> SIERRA LEONE</span></li>
+								<li><span><img src="images/flags/equador.svg"> ECUADOR</span></li>
+								<li><span><img src="images/flags/morocco.svg"> MOROCCO</span></li>
+								<li><span><img src="images/flags/sierra-leon.svg"> SIERRA LEONE</span></li>
+								<li><span><img src="images/flags/equador.svg"> ECUADOR</span></li>
+								<li><span><img src="images/flags/morocco.svg"> MOROCCO</span></li>
+								<li><span><img src="images/flags/sierra-leon.svg"> SIERRA LEONE</span></li>
+							</ul>
+						</div>
+						<div class="tab-pane fade" id="pills-withdraw" role="tabpanel" aria-labelledby="pills-withdraw-tab" tabindex="0">
+						</div>
+						<div class="tab-pane fade" id="pills-coming" role="tabpanel" aria-labelledby="pills-coming-tab" tabindex="0">
+							<ul>
+								<li><span><img src="images/flags/uganda.svg"> UGANDA</span>
+									<span><a href="#" class="btn-secondary btn-reminder">Notify me <img src="images/sys.alarm.on.svg"></a></span>
+									<span><a href="#" class="btn-reminder-xs"><img src="images/sys.alarm.on.svg"></a></span>
+								</li>
+								<li><span><img src="images/flags/salvador.svg"> EL SALVADOR</span>
+									<span><a href="#" class="btn-secondary btn-reminder">Notify me <img src="images/sys.alarm.on.svg"></a></span>
+									<span><a href="#" class="btn-reminder-xs"><img src="images/sys.alarm.on.svg"></a></span>
+								</li>
+								<li><span><img src="images/flags/philippines.svg"> PHILIPPINES</span>
+									<span><a href="#" class="btn-secondary btn-reminder">Notify me <img src="images/sys.alarm.on.svg"></a></span>
+									<span><a href="#" class="btn-reminder-xs"><img src="images/sys.alarm.on.svg"></a></span>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<section class="container-fluid feature-cont">
+		<div class="container">
+			<div class="row title-cont">
+				<div class="col-lg-12 text-center">
+					<h3 class="show-desktop">How you can make the most of your MoneyGram Wallet:</h3>
+					<h3 class="show-mobile">Why use MoneyGram Wallet?</h3>
+				</div>
+			</div>
+			<div class="row icon-cont feature-slider">
+				<div class="col-lg-4">
+					<img src="images/fast-access-icon.svg" class="feature-icon">
+					<h4>Fast access to cash</h4>
+					<p>Convert your USDC into cash whenever you need it.</p>
+				</div>
+				<div class="col-lg-4">
+					<img src="images/mg-location-icon.svg" class="feature-icon">
+					<h4>Thousands of participating MoneyGram locations</h4>
+					<p>Add and Withdraw USDC on-the-go at one of our 300k locations</p>
+				</div>
+				<div class="col-lg-4">
+					<img src="images/no-time-icon.svg" class="feature-icon">
+					<h4>No timed pickup rules</h4>
+					<p>Hold USDC in your wallet for as long as you need.</p>
+				</div>
+				<div class="col-lg-4">
+					<img src="images/inflation-icon.svg" class="feature-icon">
+					<h4>Help protect against inflation with USDC</h4>
+					<p>USDC is a stablecoin with a value matched 1:1 with the US dollar.</p>
+				</div>
+				<div class="col-lg-4">
+					<img src="images/flexible-withdraw-icon.svg" class="feature-icon">
+					<h4>Flexible withdraws</h4>
+					<p>Withdraw USDC as cash in any amount convenient for you.</p>
+				</div>
+				<div class="col-lg-4">
+					<img src="images/shield-icon.svg" class="feature-icon">
+					<h4>Safe and secure storage</h4>
+					<p>Hold USDC in your wallet and save it for when you need it most.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="container-fluid wallet-info-cont">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12">
+					<p class="small">Learn more</p>
+					<h3>Want to learn how to use the MoneyGram Wallet?</h3>
+					<p>Learn more about how key features can help you add, save, and send USDC using MoneyGram Wallet.</p>
+					<div class="info-download-btn">
+						<a href="how-to-use.html#create-wallet" class="info-btn">Create a wallet</a>
+						<a href="how-to-use.html#add-usdc" class="info-btn">Add USDC</a>
+						<a href="how-to-use.html#withdraw-usdc" class="info-btn">Withdraw USDC</a>
+						<a href="how-to-use.html#send-usdc" class="info-btn">Send USDC</a>
+						<a href="how-to-use.html#request-usdc" class="info-btn">Request USDC</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="container-fluid offer-cont">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12 opportunities">
+					<p class="small">Special Entry Offers!</p>
+					<img src="images/gift-offer.svg" class="app-icon img-fluid">
+					<h2>Get Rewards When You Send USDC <br>To friends and family</h2>
+					<p class="italics">First 1000 people to send 50 USDC or more get 10 USDC in rewards. Limitations apply.</p>
+					<div class="mkt-download">
+						<a class="btn" href="#"><img src="images/Apple Marketplace.png"></a>
+						<a class="btn" href="#"><img src="images/Google Marketplace.png"></a>
+					</div>
+					<div class="qr-code">
+						<img src="images/MoneyGram_QR.svg">
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="container-fluid usdc-cont">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-6 usdc-content">
+					<div class="usdc-log-cont">
+						<img src="images/USDC_Logo_OnDark.png" class="usdc-logo">
+						<h6>What is it?</h6>
+					</div>
+					<strong>USDC is a stablecoin with a value matched 1:1 to the US dollar.</strong>
+					<p>These digital dollars are 100% backed by highly liquid cash and cash equivalent assets. USDC is issued by Circle, a global financial technology company committed to maintaining the stability and backing of USDC over time - so it is always redeemable 1:1 for US dollars.</p>
+				</div>
+				<div class="col-lg-6 usdc-img">
+					<img src="images/bit-coin.png" class="coin img-fluid">
+				</div>
+			</div>
+			<div class="row usdc-benefits gx-5 usdc-slider">
+				<div class="col-md-4">
+					<img src="images/gen.paperplane.png" class="feature-icon">
+					<h4>USDC can be sent around the world - fast</h4>
+					<p>USDC can be sent across borders in <br>seconds so you can save time and money <br>on remittances.</p>
+				</div>
+				<div class="col-md-4">
+					<img src="images/arr.arrow.2.circlepath.png" class="feature-icon">
+					<h4>USDC is accessible globally - 24/7/365</h4>
+					<p>Transacting with USDC doesn’t require a <br>bank account. All you need is an internet <br>connection.</p>
+				</div>
+				<div class="col-md-4">
+					<img src="images/gen.paperplane.png" class="feature-icon">
+					<h4>USDC helps protect against hyperinflation.</h4>
+					<p>USDC is a digital dollar that maintains it’s <br>value over time.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="container-fluid help-center-cta">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12 content">
+					<h3>Still not sure MoneyGram Wallet is right for you?</h3>
+					<p>Visit our help center to learn more about how MoneyGram Wallet & USDC can benefit you.</p>
+					<a href="help-faq-starting-point.html" class="btn primary-btn learn-btn">Learn more</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="container-fluid get-started">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12 opportunities">
+					<h2>Get started now</h2>
+					<p class="italics">First 1000 people to send 50 USDC or more get 10 USDC in rewards. Limitations apply.</p>
+					<div class="mkt-download">
+						<a class="btn" href="#"><img src="images/Apple Marketplace.png"></a>
+						<a class="btn" href="#"><img src="images/Google Marketplace.png"></a>
+					</div>
+					<div class="qr-code">
+						<img src="images/MoneyGram_QR.svg">
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="container-fluid footer-grey">
+		<div class="container footer-links">
+			<div class="row">
+				<div class="col-lg-3 pos-rel">
+					<div class="title-container">
+						<strong>Legal information</strong>
+						<div class="status"><i class="fa-solid fa-chevron-down"></i></div>
+					</div>
+					<ul>
+						<li><a href="https://www.moneygram.com/intl/privacy-notice">Privacy notice</a></li>
+						<li><a href="https://corporate.moneygram.com/terms-of-use">Terms of use</a></li>
+						<li><a href="http://corporate.moneygram.com/compliance?_ga=2.112633476.1688120439.1722462795-1489478032.1721145403">Compliance</a></li>
+						<li><a href="#">Legal and licensing</a></li>
+					</ul>
+				</div>
+				<div class="col-lg-3 pos-rel">
+					<div class="title-container">
+						<strong>Corporate</strong>
+						<div class="status"><i class="fa-solid fa-chevron-down"></i></div>
+					</div>
+					<ul>
+						<li><a href="https://www.moneygram.com/intl/about-moneygram-en">About MoneyGram</a></li>
+						<li><a href="https://careers.moneygram.com/?_ga=2.242360517.634954272.1722620470-1489478032.1721145403">Careers</a></li>
+						<li><a href="#">ScamAwareness.org</a></li>
+					</ul>
+				</div>
+				<div class="col-lg-3 pos-rel">
+					<div class="title-container">
+						<strong>Digital partners</strong>
+						<div class="status"><i class="fa-solid fa-chevron-down"></i></div>
+					</div>
+					<ul>
+						<li><a href="#">Send from MoneyGram</a></li>
+						<li><a href="http://corporate.moneygram.com/become-an-agent?_ga=2.242360517.634954272.1722620470-1489478032.1721145403">Become an agent</a></li>
+						<li><a href="https://agentreporting.moneygram.com/?_ga=2.242360517.634954272.1722620470-1489478032.1721145403">Agent reports</a></li>
+					</ul>
+				</div>
+				<div class="col-lg-3 address-col">
+					<img src="images/MoneyGram-Wallet_Logo_white.png" class="footer-logo">
+					<p>© 2024 MoneyGram. <br>
+						MoneyGram Payment Systems, Inc., 1550 Utica <br>Avenue S., Suite 100, Minneapolis, MN 55416. <br><br>
+						MoneyGram and the Globe are marks of MoneyGram.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="container-fluid footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-9 disclaimer">
+					<p>Authorized to do business in all 50 states, D.C. and all U.S. territories, NMLS #898432. Licensed as a Money Transmitter by the New York State Department of Financial Services. Massachusetts Check Seller License #CS0025, Foreign Transmittal License #FT89432. ©2024 MoneyGram.</p>
+				</div>
+				<div class="col-lg-3 social-media">
+					<p>Follow us on:</p>
+					<div class="icons">
+						<a href="#"><img src="images/sm_facebook.png"></a>
+						<a href="#"><img src="images/x-icon.png"></a>
+						<a href="#"><img src="images/sm_youtube.png"></a>
+						<a href="#"><img src="images/sm_linkedin.png"></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<script src="js/jquery.js"></script>
+	<script src="js/bootstrap.bundle.min.js"></script>
+	<script src="js/slick.js"></script>
+	<script src="js/jquery-accordion.js"></script>
+	<script src="js/custom.js"></script>
+</body>
+
+</html>
